@@ -147,19 +147,6 @@ dual_demo_run.py          # resolved + escalated demo
 - If set, `parse_request_text` and `response_generation` can use Gemini (`gemini-1.5-flash`).
 
 ---
-
-## 📦 Submission Checklist
-- GitHub repo link (this code)  
-- Short demo video link showing:
-  - Stage modeling
-  - State persistence (inspect `history` in final payload)
-  - Two runs: resolved (closed) and escalated  
-- Latest resume attached  
-- Email sent to:  
-  `santosh.thota@analytos.ai` (To)  
-  `shashwat.shlok@analytos.ai`, `sasidhar.sunkesula@analytos.ai` (Cc)  
-  Subject: `Lang Graph Agent Task – <Your Name>`
-
 ---
 
 ## 🧯 Troubleshooting 
